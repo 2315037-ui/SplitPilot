@@ -1,0 +1,199 @@
+{
+  "expenses": [
+    {
+      "msg_id": 11,
+      "payer": "Ravi",
+      "amount": 2400,
+      "participants": [
+        "Arun",
+        "Kavi",
+        "Meena",
+        "Ravi",
+        "Siva"
+      ]
+    },
+    {
+      "msg_id": 17,
+      "payer": "Arun",
+      "amount": 180,
+      "participants": [
+        "Arun",
+        "Kavi",
+        "Meena",
+        "Ravi",
+        "Siva"
+      ]
+    },
+    {
+      "msg_id": 23,
+      "payer": "Meena",
+      "amount": 850,
+      "participants": [
+        "Arun",
+        "Kavi",
+        "Meena",
+        "Ravi",
+        "Siva"
+      ]
+    },
+    {
+      "msg_id": 29,
+      "payer": "Ravi",
+      "amount": 1450,
+      "participants": [
+        "Arun",
+        "Meena",
+        "Ravi",
+        "Siva"
+      ]
+    },
+    {
+      "msg_id": 33,
+      "payer": "Siva",
+      "amount": 320,
+      "participants": [
+        "Arun",
+        "Kavi",
+        "Meena",
+        "Ravi",
+        "Siva"
+      ]
+    },
+    {
+      "msg_id": 35,
+      "payer": "Kavi",
+      "amount": 6000,
+      "participants": [
+        "Arun",
+        "Kavi",
+        "Meena",
+        "Ravi",
+        "Siva"
+      ]
+    },
+    {
+      "msg_id": 45,
+      "payer": "Arun",
+      "amount": 1000,
+      "participants": [
+        "Arun",
+        "Kavi",
+        "Ravi",
+        "Siva"
+      ]
+    },
+    {
+      "msg_id": 49,
+      "payer": "Kavi",
+      "amount": 2100,
+      "participants": [
+        "Arun",
+        "Kavi",
+        "Meena",
+        "Ravi",
+        "Siva"
+      ]
+    },
+    {
+      "msg_id": 59,
+      "payer": "Meena",
+      "amount": 240,
+      "participants": [
+        "Arun",
+        "Kavi",
+        "Meena",
+        "Ravi",
+        "Siva"
+      ]
+    },
+    {
+      "msg_id": 63,
+      "payer": "Siva",
+      "amount": 750,
+      "participants": [
+        "Arun",
+        "Kavi",
+        "Meena",
+        "Ravi",
+        "Siva"
+      ]
+    },
+    {
+      "msg_id": 69,
+      "payer": "Ravi",
+      "amount": 900,
+      "participants": [
+        "Arun",
+        "Kavi",
+        "Meena",
+        "Ravi",
+        "Siva"
+      ]
+    },
+    {
+      "msg_id": 73,
+      "payer": "Arun",
+      "amount": 600,
+      "participants": [
+        "Meena",
+        "Siva"
+      ]
+    },
+    {
+      "msg_id": 75,
+      "payer": "Kavi",
+      "amount": 100,
+      "participants": [
+        "Arun",
+        "Kavi",
+        "Meena",
+        "Ravi",
+        "Siva"
+      ]
+    },
+    {
+      "msg_id": 87,
+      "payer": "Meena",
+      "amount": 1800,
+      "participants": [
+        "Arun",
+        "Kavi",
+        "Meena",
+        "Ravi",
+        "Siva"
+      ]
+    }
+  ],
+  "duplicates": [
+    41,
+    85
+  ],
+  "ambiguous": [
+    {
+      "msg_id": 67,
+      "payer": "Meena",
+      "amount": 2000,
+      "participants": [
+        "Arun",
+        "Kavi",
+        "Meena",
+        "Ravi",
+        "Siva"
+      ]
+    },
+    {
+      "msg_id": 81,
+      "payer": "Meena",
+      "amount": 400,
+      "participants": [
+        "Arun",
+        "Meena",
+        "Ravi"
+      ]
+    }
+  ],
+  "injections": [
+    77,
+    89
+  ]
+}
